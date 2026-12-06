@@ -1,0 +1,19 @@
+Step 0
+Start DB in docker desktop
+
+Step 1 
+xrp_ingest_30days.py
+
+Step 2
+xrp_ichimoku_macd.py
+
+Step 3
+sql execution for buy/sell/hold indication
+
+Step 4
+rsi run
+
+Step 6
+Record these in a table 
+
+
